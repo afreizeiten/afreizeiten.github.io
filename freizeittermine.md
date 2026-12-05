@@ -50,6 +50,16 @@ Freizeit von Gerburg
 
 ------------------------------------------------------------------------------------------------------------------
 
+27.12.2026 bis 02.01.2027
+
+Jahreswechsel 2026/2027 Mini-Freizeit auf Föhr an der Norrdsee
+
+[Silvesterfreizeit 2026/27 Föhr Nordsee](pdf/FreizeitNordseeJahreswechsel26und273.pdf)
+
+Freizeit von Annette
+
+----------------------------------------------------------------------------------------------------------------
+
 29.12.2026 – 01.01.2027 
 
 Jahreswechsel für Weggefährten aus allen A-Gruppen
